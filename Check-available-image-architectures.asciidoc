@@ -1,0 +1,5 @@
+Check Docker images locally with : 
+
+```
+docker buildx imagetools inspect ghusta/postgres-world-db
+```
