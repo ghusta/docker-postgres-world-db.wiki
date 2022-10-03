@@ -1,3 +1,7 @@
+NOTE: **DEPRECATED**
+
+It should now be done by CI (GitHub Actions).
+
 # Build
 `docker build -t ghusta/postgres-world-db:2.6.3 -t ghusta/postgres-world-db:2.6 -t ghusta/postgres-world-db:latest .`
 
